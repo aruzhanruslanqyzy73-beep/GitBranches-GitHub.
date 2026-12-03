@@ -1,103 +1,138 @@
+
 <!DOCTYPE html>
 <html lang="kk">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Менің алғашқы сайтым</title>
-    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sixtyfour+Convergence&display=swap" rel="stylesheet">
-style.css ішіне:
-h1 {
-    font-family: "Sixtyfour Convergence", sans-serif;
-}
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sixtyfour+Convergence&display=swap" rel="stylesheet">
 
+    <!-- CSS файлын қосу -->
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
-    <h1>Менің алғашқы сайтым</h1>
-    <p>Git жүйесі арқылы жасалған сайт.</p>
+
+<body id="home">
+
+    <!-- HEADER -->
     <header class="header">
-    <div class="container header-content">
-        <a href="#" class="logo">MY WEBSITE</a>
+        <div class="container header-content">
 
-        <nav class="navigation">
-            <a href="#home">Басты бет</a>
-            <a href="#about">Біз туралы</a>
-            <a href="#contact">Байланыс</a>
-        </nav>
-    </div>
-</header>
-style.css ішіне Header стилін қосамыз:
-.header {
-    background: #24243e;
-    color: white;
-    padding: 22px 8%;
-}
+            <a href="#home" class="logo">MY WEBSITE</a>
 
-.header-content {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
+            <nav class="navigation">
+                <a href="#home">Басты бет</a>
+                <a href="#about">Біз туралы</a>
+                <a href="#contact">Байланыс</a>
+            </nav>
 
-.logo,
-.navigation a {
-    color: white;
-    text-decoration: none;
-}
-
-.navigation {
-    display: flex;
-    gap: 30px;
-}
-<main id="home">
-    <section class="hero">
-        <h1>Менің алғашқы веб-сайтым</h1>
-        <p>HTML, CSS және JavaScript технологиялары.</p>
-        <a href="#about">Толығырақ</a>
-    </section>
-
-    <section id="about">
-        <h2>Біздің мүмкіндіктеріміз</h2>
-
-        <div class="cards">
-            <article class="card">
-                <h3>HTML</h3>
-                <p>Сайт құрылымын жасайды.</p>
-            </article>
-
-            <article class="card">
-                <h3>CSS</h3>
-                <p>Сайт дизайнын безендіреді.</p>
-            </article>
-
-            <article class="card">
-                <h3>JavaScript</h3>
-                <p>Сайтқа функционал қосады.</p>
-            </article>
         </div>
-    </section>
-</main>
-style.css ішіне:
-.hero {
-    padding: 80px 8%;
-    text-align: center;
-    background: #e0eafc;
-}
+    </header>
 
-.cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    padding: 40px 8%;
-}
+    <!-- MAIN -->
+    <main>
 
-.card {
-    padding: 25px;
-    background: white;
-    border-radius: 15px;
-}
+        <!-- Басты бөлім -->
+        <section class="hero">
+            <div class="container">
+
+                <p class="subtitle">ҚОШ КЕЛДІҢІЗ!</p>
+
+                <h1>Менің алғашқы веб-сайтым</h1>
+
+                <p class="description">
+                    Бұл сайт Git, HTML, CSS және JavaScript
+                    технологиялары арқылы жасалған.
+                </p>
+
+                <a href="#about" class="main-button">
+                    Толығырақ
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Біз туралы бөлім -->
+        <section id="about" class="about">
+            <div class="container">
+
+                <h2>Біздің мүмкіндіктеріміз</h2>
+
+                <p class="about-description">
+                    Бұл жобада веб-бағдарламалаудың негізгі
+                    технологиялары қолданылды.
+                </p>
+
+                <div class="cards">
+
+                    <article class="card">
+                        <h3>HTML</h3>
+                        <p>
+                            HTML веб-беттің құрылымын жасауға
+                            арналған белгілеу тілі.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>CSS</h3>
+                        <p>
+                            CSS сайттың сыртқы көрінісін,
+                            түсін және дизайнын безендіреді.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>JavaScript</h3>
+                        <p>
+                            JavaScript сайтқа интерактивті
+                            мүмкіндіктер мен әрекеттер қосады.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Қосымша бөлім -->
+        <section class="contact-section">
+            <div class="container">
+
+                <h2>Біздің жобамыз</h2>
+
+                <p>
+                    Бұл сайт Git жүйесінде тармақтармен
+                    жұмыс істеу тәжірибесі ретінде жасалды.
+                </p>
+
+                <a href="#contact" class="main-button">
+                    Байланыс
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+
+            <p>
+                © 2026 Менің алғашқы сайтым.
+                Барлық құқықтар қорғалған.
+            </p>
+
+            <a href="#home">Жоғарыға оралу ↑</a>
+
+        </div>
+    </footer>
+
+    <!-- JavaScript файлын қосу -->
+    <script src="assets/js/main.js"></script>
 
 </body>
-<script src="assets/js/main.js"></script>
 </html>
